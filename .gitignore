@@ -1,0 +1,7 @@
+*
+!/.gitignore
+!/README.md
+!/TEMPLATE.md
+!/notes/
+!/notes/day[0-9][0-9].md
+!/notes/day[0-9][0-9].py
